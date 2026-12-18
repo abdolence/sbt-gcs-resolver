@@ -28,7 +28,7 @@ crossScalaVersions := Seq( sbt1PluginScalaVersion, sbt2PluginScalaVersion )
 
 libraryDependencies ++= Seq(
   "com.google.cloud" % "google-cloud-storage" % "2.78.0",
-  "org.scalameta"   %% "munit"                % "1.3.6" % Test
+  "org.scalameta"   %% "munit"                % "1.3.7" % Test
 )
 
 sbtPlugin := true
